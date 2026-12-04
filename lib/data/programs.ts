@@ -4,7 +4,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
   {
     id: 'foundation',
     title: 'Foundation Pathway',
-    ageGroup: 'U-6 to U-10',
+    ageGroup: 'U-5 to U-8',
     description: 'Built around loving the ball, basic motor skills, and joyful early football development through playful drills, movement games, and small-sided play.',
     focus: [
       'Ball love & basic motor skills',
@@ -19,7 +19,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
   {
     id: 'junior-dev',
     title: 'Developmental Pathway',
-    ageGroup: 'U-11 to U-14',
+    ageGroup: 'U-9 to U-10',
     description: 'Introduces tactical systems, positional awareness, and structured competitive play for players moving into serious development.',
     focus: [
       'Tactical awareness & positional understanding',
@@ -34,7 +34,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
   {
     id: 'advanced-dev',
     title: 'Advanced Competitive Pathway',
-    ageGroup: 'U-15 to U-17',
+    ageGroup: 'U-11 to U-14',
     description: 'Prepares players for district, state, and youth league trials with stronger match exposure, decision-making, and all-weather training environments.',
     focus: [
       'Match model implementation & team systems',
@@ -49,7 +49,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
   {
     id: 'competitive-pathway',
     title: 'Competitive Pathway',
-    ageGroup: 'Selective / 15–19 years',
+    ageGroup: 'Selective / 15-18 years',
     description: 'High-performance route for standout players seeking competitive trials, inter-institutional competition, and a clear transition into the wider Indian football ecosystem.',
     focus: [
       'Professional-style technical refinement',

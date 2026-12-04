@@ -113,16 +113,16 @@ export default function Footer() {
             <h4 className="text-sm font-bold text-white uppercase tracking-wider">Academy Pathways</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/programs#foundation" className="hover:text-emerald-400 transition-colors">Foundation (6–9 yrs)</Link>
+                <Link href="/programs#foundation" className="hover:text-emerald-400 transition-colors">Foundation (5-8 yrs)</Link>
               </li>
               <li>
-                <Link href="/programs#junior-dev" className="hover:text-emerald-400 transition-colors">Junior Dev (10–13 yrs)</Link>
+                <Link href="/programs#junior-dev" className="hover:text-emerald-400 transition-colors">Junior Dev (9-10 yrs)</Link>
               </li>
               <li>
-                <Link href="/programs#advanced-dev" className="hover:text-emerald-400 transition-colors">Advanced (14–17 yrs)</Link>
+                <Link href="/programs#advanced-dev" className="hover:text-emerald-400 transition-colors">Advanced (11-14 yrs)</Link>
               </li>
               <li>
-                <Link href="/programs#competitive" className="hover:text-emerald-400 transition-colors">Competitive Pathway</Link>
+                <Link href="/programs#competitive" className="hover:text-emerald-400 transition-colors">Competitive Pathway (15-18 yrs)</Link>
               </li>
               <li>
                 <Link href="/registration" className="hover:text-emerald-400 font-bold text-emerald-400 flex items-center gap-1">
