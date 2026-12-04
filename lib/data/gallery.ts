@@ -1,0 +1,60 @@
+import { GalleryItem } from '@/types/academy';
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: 'gal-1',
+    title: 'High Intensity Dribbling Drills',
+    category: 'Training',
+    image: '/gallery/_SVP9630.JPG',
+    date: 'July 2026',
+    caption: 'Junior squad refining close-control footwork during weekly tactical sessions.',
+  },
+  {
+    id: 'gal-2',
+    title: 'Regional Youth Championship Final',
+    category: 'Matches',
+    image: '/gallery/_SVP9445.JPG',
+    date: 'June 2026',
+    caption: 'U-16 squad celebrating a thrilling 3-1 victory in the regional tournament finals.',
+  },
+  {
+    id: 'gal-3',
+    title: 'Goalkeeper Reaction & Distribution',
+    category: 'Training',
+    image: '/gallery/_SVP9847.JPG',
+    date: 'June 2026',
+    caption: 'Specialized 1-on-1 goalkeeping clinic focused on rapid reflexes and distribution.',
+  },
+  {
+    id: 'gal-4',
+    title: 'Annual Summer Showcase Cup',
+    category: 'Tournaments',
+    image: '/gallery/_SVP9633.JPG',
+    date: 'May 2026',
+    caption: 'Hosting 16 youth teams in our annual summer showcase tournament.',
+  },
+  {
+    id: 'gal-5',
+    title: 'Pro Player Masterclass & Q&A',
+    category: 'Events',
+    image: '/gallery/_SVP9692.JPG',
+    date: 'April 2026',
+    caption: 'Visiting professional guest speaker sharing advice on athletic discipline.',
+  },
+  {
+    id: 'gal-6',
+    title: 'Tactical Team Session & Video Review',
+    category: 'Training',
+    image: '/gallery/_SVP9689.JPG',
+    date: 'March 2026',
+    caption: 'U-14 tactical positioning workout on the main synthetic floodlit pitch.',
+  },
+  {
+    id: 'gal-7',
+    title: 'Warmup & Strengthening Routines',
+    category: 'Training',
+    image: '/gallery/_SVP8956.JPG',
+    date: 'February 2026',
+    caption: 'Players performing dynamic stretch exercises before the training program starts.',
+  },
+];
